@@ -4,7 +4,7 @@
 
 ### Mark Down: [Toturial](https://www.markdowntutorial.com/)
 
-* [Italics and bold](C:\Users\Nicol\OneDrive\Skrivebord\Skole\Images\page 1.PNG)
+* [Italics and bold](https://www.markdowntutorial.com/lesson/1/)
 * [Headers](https://spec.commonmark.org/dingus/)
 * [Links](https://johnmacfarlane.net/babelmark2/faq.html)
 * [Images](https://www.markdownguide.org/https://www.markdownguide.org/)
