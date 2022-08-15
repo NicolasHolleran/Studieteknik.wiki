@@ -4,7 +4,7 @@
 
 ### Mark Down: [Toturial](https://www.markdowntutorial.com/)
 
-* [Italics and bold](https://github.com/NicolasHolleran/Studieteknik/wiki/Italics and bold)
+* [Italics and bold](https://github.com/NicolasHolleran/Studieteknik/wiki/Italics-and-bold)
 * [Headers](https://github.com/NicolasHolleran/Studieteknik/wiki/Headers)
 * [Links](https://github.com/NicolasHolleran/Studieteknik/wiki/Links)
 * [Images](https://github.com/NicolasHolleran/Studieteknik/wiki/Images)
