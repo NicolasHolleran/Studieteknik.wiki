@@ -4,13 +4,13 @@
 
 ### Mark Down: [Toturial](https://www.markdowntutorial.com/)
 
-* [Italics and bold](https://www.markdowntutorial.com/lesson/1/)
-* [Headers](https://www.markdowntutorial.com/lesson/2/)
+* [Italics and bold](https://github.com/NicolasHolleran/Studieteknik/wiki/Italics)
+* [Headers](https://github.com/NicolasHolleran/Studieteknik/wiki/Headers)
 * [Links](https://github.com/NicolasHolleran/Studieteknik/wiki/Links)
-* [Images](https://www.markdowntutorial.com/lesson/4/)
-* [Blockquotes](https://www.markdowntutorial.com/lesson/5/)
-* [Lists](https://www.markdowntutorial.com/lesson/6/)
-* [Paragraphs](https://www.markdowntutorial.com/lesson/7/)
+* [Images](https://github.com/NicolasHolleran/Studieteknik/wiki/Images)
+* [Blockquotes](https://github.com/NicolasHolleran/Studieteknik/wiki/Blockquotes)
+* [Lists](https://github.com/NicolasHolleran/Studieteknik/wiki/Lists)
+* [Paragraphs](https://github.com/NicolasHolleran/Studieteknik/wiki/Paragraphs)
 
 
 
