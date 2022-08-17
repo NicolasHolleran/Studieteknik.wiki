@@ -12,7 +12,7 @@
 * [Lists](https://github.com/NicolasHolleran/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/NicolasHolleran/Studieteknik/wiki/Paragraphs)
 
-*[Softwareudviklingsmodeller](https://github.com/NicolasHolleran/Studieteknik/wiki/Softwareudviklingsmodel)
+* [Softwareudviklingsmodeller](https://github.com/NicolasHolleran/Studieteknik/wiki/Softwareudviklingsmodel)
 
 
 
