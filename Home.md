@@ -17,7 +17,7 @@
 
 ### Use Case
 * [UsecaseDiagram](https://github.com/NicolasHolleran/Images/blob/main/UseCaeDiagramDone%20.png)
-* [UseCaseDescription(https://github.com/NicolasHolleran/Images/blob/main/Usecasedescription.PNG)
+* [UseCaseDescription](https://github.com/NicolasHolleran/Images/blob/main/Usecasedescription.PNG)
 
 ### WireFrame
 * [WireFrame](https://github.com/NicolasHolleran/Images/blob/main/WireFrame.png)
