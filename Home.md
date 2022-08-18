@@ -15,6 +15,13 @@
 ### SoftwareUdvikling
 * [Softwareudviklingsmodeller](https://github.com/NicolasHolleran/Studieteknik/wiki/Softwareudviklingsmodel)
 
+### Use Case
+*[UsecaseDiagram](https://github.com/NicolasHolleran/Images/blob/main/UseCaeDiagramDone%20.png)
+*[UseCaseDescription(https://github.com/NicolasHolleran/Images/blob/main/Usecasedescription.PNG)
+
+### 
+*[WireFrame](https://github.com/NicolasHolleran/Images/blob/main/WireFrame.png)
+
 
 
 
