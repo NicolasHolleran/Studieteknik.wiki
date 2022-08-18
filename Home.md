@@ -12,14 +12,14 @@
 * [Lists](https://github.com/NicolasHolleran/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/NicolasHolleran/Studieteknik/wiki/Paragraphs)
 
-### SoftwareUdvikling
+###  SoftwareUdvikling
 * [Softwareudviklingsmodeller](https://github.com/NicolasHolleran/Studieteknik/wiki/Softwareudviklingsmodel)
 
-### Use Case
+###  Use Case
 *[UsecaseDiagram](https://github.com/NicolasHolleran/Images/blob/main/UseCaeDiagramDone%20.png)
 *[UseCaseDescription(https://github.com/NicolasHolleran/Images/blob/main/Usecasedescription.PNG)
 
-### 
+### WireFrame
 *[WireFrame](https://github.com/NicolasHolleran/Images/blob/main/WireFrame.png)
 
 
